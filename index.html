@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking_Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+  
+</head>
+<body class="loading-bg">
+
+
+<nav>
+  <div class="nav_logo">
+      <div class="logo-loader" id="logoLoader">
+    <a href="index.html">
+      <img src="./images/stackly_logo.webp" alt="logo">
+    </a>
+  </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-container">
+
+    <!-- LEFT CONTENT -->
+    <div class="hero-left">
+      <h1>
+        Manage Your Banking,<br>
+        Control Your Expenses<br>
+        With Smart Solutions
+      </h1>
+
+      <p>
+        Our digital banking platform helps you transfer money,
+        track expenses, and manage accounts securely anytime,
+        anywhere with advanced protection.
+      </p>
+
+      <!-- INFO CARD -->
+      <div class="info-card">
+        <div class="icon">🔐</div>
+        <div>
+          <h4>Secure Banking Solutions</h4>
+          <p>All transactions are encrypted and protected with modern banking security.</p>
+        </div>
+      </div>
+
+      <!-- CLIENTS + BUTTON -->
+      <div class="hero-bottom">
+        <div class="clients">
+          <img src="images/user1.jpg" alt="">
+          <img src="images/user2.jpg" alt="">
+          <img src="images/user3.jpg" alt="">
+          <img src="images/user4.jpg" alt="">
+          <img src="images/user5.jpg" alt="">
+          <span>3000+ TRUSTED CUSTOMERS</span>
+        </div>
+
+        <a href="404.html" class="btn">Open Account</a>
+      </div>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+<div class="hero-right">
+  <div class="image-slider" id="imageSlider">
+    <img src="images/bank_image1.jpg" alt="">
+    <img src="images/bank_image2.jpg" alt="">
+    <img src="images/bank_image3.jpg" alt="">
+
+        <!-- duplicate for smooth looping -->
+    <img src="images/bank_image1.jpg" alt="">
+    <img src="images/bank_image2.jpg" alt="">
+    <img src="images/bank_image3.jpg" alt="">
+  </div>
+  </div>
+</div>
+</div>
+</header>
+
+<section class="action-bar">
+  <div class="action-container">
+
+    <div class="action-item active">
+      <div class="icon"><i class="fa-solid fa-circle-exclamation"></i></div>
+      <span>Service Request</span>
+    </div>
+
+    <div class="action-item">
+      <div class="icon"><i class="fa-solid fa-key"></i></div>
+      <span>Track Applications / Service Requests</span>
+    </div>
+
+    <div class="action-item">
+      <div class="icon"><i class="fa-solid fa-lock"></i></div>
+      <span>Smart Lock</span>
+    </div>
+
+    <div class="action-item">
+      <div class="icon"><i class="fa-solid fa-credit-card"></i></div>
+      <span>Block Card</span>
+    </div>
+
+    <div class="action-item">
+      <div class="icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+      <span>Report Fraud</span>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="bank-section">
+  <div class="bank-container">
+
+    <!-- LEFT IMAGE -->
+    <div class="bank-left">
+      <img src="images/bank_dashboard.png" alt="Bank Dashboard">
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="bank-right">
+      <h2>Do More with <span>Digital Banking</span> on Your Own Terms</h2>
+      <p>
+        Manage accounts, track transactions, and grow your savings
+        with our secure and reliable banking solutions designed
+        for individuals and businesses.
+      </p>
+
+      <!-- STATS -->
+      <div class="bank-stats">
+        <div class="stat"><span>180%</span> Growth in Savings</div>
+        <div class="stat"><span>8,956+</span> Happy Customers</div>
+        <div class="stat"><span>$10,250</span> Average Monthly Transactions</div>
+        <div class="stat"><span>$5,000</span> Credit Limit Available</div>
+        <div class="stat"><span>5%</span> Cashback on Payments</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="banking-section">
+
+  <!-- LEFT CARD -->
+  <div class="account-card">
+    <h2>Open an Account</h2>
+
+<div class="account-grid">
+  <a href="404.html" class="account-item">Savings →</a>
+  <a href="404.html" class="account-item">Salary →</a>
+  <a href="404.html" class="account-item">NRI →</a>
+  <a href="404.html" class="account-item">Business →</a>
+  <a href="404.html" class="account-item">Investments →</a>
+</div>
+
+
+    <a href="404.html" class="view-all">VIEW ALL</a>
+  </div>
+
+ <div class="loan-card">
+
+  <div class="loan-left">
+    <h2>Choose Your Loan</h2>
+
+<div class="loan-tabs">
+  <a href="404.html" class="tab active">
+    <i class="fa-solid fa-link"></i> Personal
+  </a>
+
+  <a href="404.html" class="tab">
+    <i class="fa-solid fa-house"></i> Home
+  </a>
+
+  <a href="404.html" class="tab">
+    <i class="fa-solid fa-car"></i> Vehicle
+  </a>
+
+  <a href="404.html" class="tab">
+    <i class="fa-solid fa-graduation-cap"></i> Education
+  </a>
+</div>
+
+    <br>
+
+<label>Amount</label>
+<div class="amount-row">
+  <input type="range" id="amountSlider" min="50000" max="5000000" step="50000" value="50000">
+  <div class="amount-box" id="amountBox">50,000</div>
+</div>
+
+<div class="scale">
+  <span>50K</span>
+  <span>10L</span>
+  <span>20L</span>
+  <span>30L</span>
+  <span>40L</span>
+  <span>50L</span>
+</div>
+
+<br>
+    <label>Duration</label><br><br>
+<div class="duration">
+  <a href="404.html" class="duration-btn active">6 Months</a>
+  <a href="404.html" class="duration-btn">1 Year</a>
+  <a href="404.html" class="duration-btn">2 Year</a>
+  <a href="404.html" class="duration-btn">
+    <i class="fa-regular fa-calendar"></i> Custom
+  </a>
+</div>
+  </div>
+
+  <div class="loan-result">
+    <p>Interest Rate @ <span id="rate">10.45</span>% <i class="fa-solid fa-pen"></i></p>
+    <h1 id="emi">₹0</h1>
+    <p>Total Interest: ₹<span id="interest">0</span></p>
+    <p>Disclaimer and Term & Consitions Applied</p>
+
+    <div class="loan-info">
+      <p>Minimal documentation</p>
+      <p>No Collateral required</p>
+    </div>
+
+    <div class="loan-buttons">
+      <a href="404.html" class="btn dark">DETAILS</a>
+      <a href="404.html" class="btn light">APPLY NOW</a>
+    </div>
+  </div>
+
+</div>
+
+</section>
+
+<section class="trust-section">
+  <div class="trust-container">
+
+    
+    <h1 class="typing heading-line" id="headingText">
+      Reliable Banking for a Digital World
+    </h1>
+
+    <p class="typing text-line" id="paraText">
+      Secure, fast, and reliable digital banking solutions designed 
+      to simplify your financial journey.
+    </p>
+
+
+  </div>
+</section>
+
+<section class="cards-section">
+  <h2 class="section-title">Choose Your Credit Card</h2>
+
+  <div class="cards-container">
+
+    <!-- Card 1 -->
+    <div class="credit-card-box">
+
+      <!-- Floating Image -->
+      <div class="credit-image">
+        <span class="badge">Hot Selling</span>
+        <img src="images/card1.png" alt="Sapphiro Card">
+      </div>
+
+      <!-- Content -->
+      <div class="card-content">
+        <h3>Sapphiro ↗</h3>
+
+        <span class="tag">BEST FOR</span>
+
+        <p class="desc">Premium lifestyle offers</p>
+
+        <p class="features">
+          Lounge Access | Golf Rounds | Movie Offers
+        </p>
+
+        <div class="card-links">
+          <a href="404.html">APPLY</a>
+          <a href="404.html">DETAILS</a>
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- Card 2 -->
+    <div class="credit-card-box">
+
+      <div class="credit-image">
+        <span class="badge">Exclusive Rewards</span>
+        <img src="images/card2.png" alt="Rubyx Card">
+      </div>
+
+      <div class="card-content">
+        <h3>Rubyx ↗</h3>
+
+        <span class="tag">BEST FOR</span>
+
+        <p class="desc">High-end lifestyle perks</p>
+
+        <p class="features">
+          Welcome Vouchers | Golf | Lounge Access
+        </p>
+
+        <div class="card-links">
+          <a href="404.html">APPLY</a>
+          <a href="404.html">DETAILS</a>
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- Card 3 -->
+    <div class="credit-card-box">
+
+      <div class="credit-image">
+        <span class="badge">Popular</span>
+        <img src="images/card3.png" alt="Coral Card">
+      </div>
+
+      <div class="card-content">
+        <h3>Coral ↗</h3>
+
+        <span class="tag">BEST FOR</span>
+
+        <p class="desc">Everyday or on-the-go spends</p>
+
+        <p class="features">
+          Lounge Access | Movie Offers
+        </p>
+
+        <div class="card-links">
+          <a href="404.html">APPLY</a>
+          <a href="404.html">DETAILS</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="mobile-banking">
+  <div class="mobile-container">
+
+    <div class="mobile-left">
+      <h1>Seamless Mobile <br> Banking</h1>
+    </div>
+
+    <div class="mobile-right">
+      <img src="images/qr_code.png" alt="QR Code">
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo / About -->
+    <div class="footer-col">
+      <h3>Stackly Bank</h3>
+      <p>
+        Secure and seamless banking solutions designed 
+        to simplify your financial journey.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="404.html">Accounts</a></li>
+        <li><a href="404.html">Loans</a></li>
+        <li><a href="404.html">Credit Cards</a></li>
+        <li><a href="404.html">Net Banking</a></li>
+      </ul>
+    </div>
+
+    <!-- Support -->
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="404.html">Help Center</a></li>
+        <li><a href="404.html">Contact Us</a></li>
+        <li><a href="404.html">Report Fraud</a></li>
+        <li><a href="404.html">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>Email: support@stackly.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Chennai, India</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Stackly Bank. All rights reserved.
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  document.querySelectorAll(".loan-tabs .tab").forEach(btn => {
+  btn.addEventListener("click", () => {
+    window.location.href = "404.html";
+  });
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  function typeWords(element, text, speed, callback) {
+    const words = text.split(" ");
+    element.textContent = "";
+    let i = 0;
+
+    function typing() {
+      if (i < words.length) {
+        element.textContent += (i === 0 ? "" : " ") + words[i];
+        i++;
+        setTimeout(typing, speed);
+      } else if (callback) {
+        callback();
+      }
+    }
+    typing();
+  }
+
+  const para = document.getElementById("paraText");
+  const heading = document.getElementById("headingText");
+
+  const paraText = para.textContent.trim();
+  const headingText = heading.textContent.trim();
+
+  para.textContent = "";
+  heading.textContent = "";
+
+  typeWords(para, paraText, 150, function () {
+    typeWords(heading, headingText, 250);
+  });
+
+});
+
+</script>
+</body>
+</html>
