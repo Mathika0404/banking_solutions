@@ -339,6 +339,9 @@ body.loading-bg::before{
   cursor: pointer;
   transition: 0.3s;
   font-size: 14px;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
 }
 
 .action-item .icon {
@@ -885,6 +888,12 @@ body.loading-bg::before{
   padding: 15px;
   background: #0d5e3c;
   font-size: 14px;
+}
+
+.footer-col iframe {
+  width: 100%;
+  height: 180px;
+  border-radius: 8px;
 }
 
 @media (max-width: 992px) {
